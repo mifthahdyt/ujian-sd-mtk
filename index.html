@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujian Online SD — IPAS Kelas IV</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Dekorasi Latar Belakang Ramah Anak -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-blue"></span>
+    <span class="blob blob-yellow"></span>
+    <span class="blob blob-mint"></span>
+  </div>
+
+  <!-- ================= HALAMAN 1: LANDING PAGE ================= -->
+  <section id="landing-page" class="page active" aria-label="Halaman Awal Ujian">
+    <header class="top-brand">
+      <div class="brand-badge">
+        <!-- Ikon Buku & Bintang SVG -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="4" y="6" width="11" height="20" rx="3" fill="#2563EB" />
+          <rect x="17" y="6" width="11" height="20" rx="3" fill="#38BDF8" />
+          <path d="M16 2.5L17.6 5.8L21.2 6.3L18.6 8.8L19.2 12.4L16 10.7L12.8 12.4L13.4 8.8L10.8 6.3L14.4 5.8L16 2.5Z" fill="#FACC15" />
+        </svg>
+        <span>EduSD SmartExam</span>
+      </div>
+      <span class="pill-tag">Kurikulum Merdeka • Fase B</span>
+    </header>
+
+    <main class="container landing-grid">
+      <div class="hero-card card">
+        <div class="hero-kicker">
+          <span class="star-icon" aria-hidden="true">★</span>
+          <span>Sumatif Akhir Semester • IPAS Kelas IV</span>
+        </div>
+        <h1 class="hero-title">UJIAN ONLINE</h1>
+        <p class="hero-subtitle">Selamat Datang, Pejuang Prestasi!</p>
+        <p class="hero-desc">
+          Kerjakan <strong>20 soal IPAS</strong> dengan teliti dan penuh semangat dalam waktu <strong>30 menit</strong>.
+          Baca setiap petunjuk soal sebelum memilih atau menuliskan jawabanmu.
+        </p>
+
+        <div class="meta-chips">
+          <div class="meta-chip chip-blue">
+            <span class="chip-label">Mata Pelajaran</span>
+            <strong class="chip-value">IPAS Kelas IV</strong>
+          </div>
+          <div class="meta-chip chip-yellow">
+            <span class="chip-label">Jumlah Soal</span>
+            <strong class="chip-value">20 SOAL</strong>
+          </div>
+          <div class="meta-chip chip-green">
+            <span class="chip-label">Durasi Ujian</span>
+            <strong class="chip-value">30 MENIT</strong>
+          </div>
+        </div>
+
+        <div class="rules-box">
+          <h2>Petunjuk &amp; Aturan Ujian</h2>
+          <ul class="rules-list">
+            <li><strong>Pilihan Ganda (1–4):</strong> Pilih satu jawaban yang paling tepat.</li>
+            <li><strong>Pilihan Ganda Kompleks (5–8):</strong> Pilih semua jawaban yang benar (bisa lebih dari satu).</li>
+            <li><strong>Menjodohkan (9–12):</strong> Pasangkan setiap pernyataan dengan huruf pilihan yang sesuai.</li>
+            <li><strong>Isian Singkat &amp; Esai (13–20):</strong> Tuliskan jawaban singkat, langkah hitungan, atau penjelasan yang jelas.</li>
+            <li><strong>Penyimpanan Otomatis:</strong> Jawaban dan sisa waktu tersimpan otomatis di browser. Jika waktu habis (00:00), ujian selesai otomatis.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="form-card card">
+        <div class="illustration-banner" aria-hidden="true">
+          <!-- Ilustrasi Pensil, Buku, & Piala -->
+          <svg viewBox="0 0 260 110" class="school-svg">
+            <rect x="12" y="16" width="236" height="78" rx="18" fill="#EFF6FF" />
+            <!-- Buku -->
+            <rect x="34" y="34" width="54" height="42" rx="6" fill="#2563EB" />
+            <rect x="40" y="40" width="42" height="30" rx="3" fill="#FFFFFF" />
+            <line x1="46" y1="48" x2="76" y2="48" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" />
+            <line x1="46" y1="56" x2="70" y2="56" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" />
+            <!-- Pensil -->
+            <g transform="translate(115, 28) rotate(22)">
+              <rect x="0" y="8" width="14" height="44" rx="2" fill="#FACC15" />
+              <polygon points="0,8 14,8 7,-4" fill="#FDE68A" />
+              <polygon points="5,-1 9,-1 7,-4" fill="#1E293B" />
+              <rect x="0" y="52" width="14" height="7" rx="2" fill="#FB7185" />
+            </g>
+            <!-- Piala -->
+            <path d="M182 32H214V46C214 55 207 61 198 61C189 61 182 55 182 46V32Z" fill="#F59E0B" />
+            <rect x="194" y="61" width="8" height="10" fill="#D97706" />
+            <rect x="185" y="71" width="26" height="6" rx="3" fill="#B45309" />
+            <circle cx="177" cy="40" r="5" stroke="#F59E0B" stroke-width="2.5" fill="none" />
+            <circle cx="219" cy="40" r="5" stroke="#F59E0B" stroke-width="2.5" fill="none" />
+          </svg>
+        </div>
+
+        <h2>Data Peserta Ujian</h2>
+        <p class="form-sub">Isi identitasmu sebelum menekan tombol mulai.</p>
+
+        <form id="start-form" novalidate>
+          <div class="form-group">
+            <label for="student-name">Nama Lengkap Peserta <span class="req">*</span></label>
+            <input
+              type="text"
+              id="student-name"
+              name="studentName"
+              placeholder="Contoh: Aisyah Putri"
+              autocomplete="name"
+              required
+            />
+            <small id="name-error" class="error-msg" role="alert"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="student-class">Kelas / Fase</label>
+            <input
+              type="text"
+              id="student-class"
+              name="studentClass"
+              value="IV / Fase B"
+              placeholder="Contoh: IV / Fase B"
+            />
+          </div>
+
+          <div id="resume-notice" class="resume-notice hidden">
+            <p><strong>Ujian sedang berlangsung ditemukan!</strong> Kamu bisa melanjutkan pengerjaan yang tersimpan atau mereset ujian.</p>
+            <div class="resume-actions">
+              <button type="button" id="btn-continue-exam" class="btn btn-secondary">Lanjutkan Ujian</button>
+              <button type="button" id="btn-reset-landing" class="btn btn-outline-danger">Reset Data</button>
+            </div>
+          </div>
+
+          <button type="submit" id="btn-start-exam" class="btn btn-primary btn-lg btn-block">
+            MULAI UJIAN
+          </button>
+        </form>
+      </div>
+    </main>
+  </section>
+
+  <!-- ================= HALAMAN 2: PENGERJAAN SOAL ================= -->
+  <section id="exam-page" class="page" aria-label="Halaman Pengerjaan Soal">
+    <header class="exam-header">
+      <div class="exam-header-inner">
+        <div class="exam-info">
+          <span class="exam-subject">IPAS Kelas IV • 20 Soal</span>
+          <div class="exam-participant">
+            Peserta: <strong id="display-student-name">-</strong> (<span id="display-student-class">IV / Fase B</span>)
+          </div>
+        </div>
+
+        <div class="exam-header-right">
+          <div id="timer-box" class="timer-box" aria-live="polite" title="Sisa Waktu Ujian">
+            <span class="timer-label">SISA WAKTU</span>
+            <strong id="timer-display" class="timer-value">00 : 30 : 00</strong>
+          </div>
+          <button type="button" id="btn-open-finish" class="btn btn-accent">
+            SELESAI UJIAN
+          </button>
+        </div>
+      </div>
+
+      <div class="progress-wrapper">
+        <div class="progress-meta">
+          <span id="active-q-indicator">Soal 1 dari 20</span>
+          <span id="progress-percent">0% Selesai</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-bar-fill" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="time-warning-banner" class="warning-banner hidden" role="alert"></div>
+
+    <main class="container exam-layout">
+      <!-- Area Utama Pertanyaan -->
+      <article class="question-panel card">
+        <div class="q-top-bar">
+          <span id="q-number-badge" class="q-badge">SOAL NO. 1</span>
+          <span id="q-type-badge" class="q-type">Pilihan Ganda</span>
+          <span id="q-saved-badge" class="q-status-pill unanswered">Belum Dijawab</span>
+        </div>
+
+        <div id="q-visual-container" class="q-visual hidden"></div>
+
+        <h2 id="q-prompt" class="q-prompt"></h2>
+        <p id="q-instruction" class="q-instruction"></p>
+
+        <div id="q-answer-area" class="q-answer-area"></div>
+
+        <div class="q-footer-nav">
+          <button type="button" id="btn-prev" class="btn btn-secondary">
+            ← SEBELUMNYA
+          </button>
+          <button type="button" id="btn-next" class="btn btn-primary">
+            SELANJUTNYA →
+          </button>
+        </div>
+      </article>
+
+      <!-- Panel Samping Navigasi & Statistik -->
+      <aside class="sidebar-panel">
+        <div class="stats-card card">
+          <h3>Status Pengerjaan</h3>
+          <div class="mini-stats">
+            <div class="mini-stat total">
+              <strong id="stat-total">20</strong>
+              <span>Total Soal</span>
+            </div>
+            <div class="mini-stat answered">
+              <strong id="stat-answered">0</strong>
+              <span>Sudah Dijawab</span>
+            </div>
+            <div class="mini-stat unanswered">
+              <strong id="stat-unanswered">20</strong>
+              <span>Belum Dijawab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-grid-card card">
+          <h3>Navigasi Nomor Soal</h3>
+          <div class="legend">
+            <span><i class="dot dot-current"></i> Aktif</span>
+            <span><i class="dot dot-answered"></i> Dijawab</span>
+            <span><i class="dot dot-empty"></i> Kosong</span>
+          </div>
+          <div id="question-nav-grid" class="question-nav-grid" role="navigation" aria-label="Nomor Soal 1 sampai 20"></div>
+        </div>
+      </aside>
+    </main>
+  </section>
+
+  <!-- ================= HALAMAN 3: HASIL UJIAN ================= -->
+  <section id="result-page" class="page" aria-label="Halaman Hasil Ujian">
+    <header class="result-top-bar no-print">
+      <div class="brand-badge">
+        <span>Hasil Ujian Online SD</span>
+      </div>
+      <div class="result-actions">
+        <button type="button" id="btn-print-result" class="btn btn-secondary">🖨️ CETAK HASIL UJIAN</button>
+        <button type="button" id="btn-jump-correction" class="btn btn-primary">📋 LIHAT KOREKSI</button>
+        <button type="button" id="btn-back-home" class="btn btn-outline">🏠 KEMBALI KE BERANDA</button>
+      </div>
+    </header>
+
+    <main class="container result-container">
+      <!-- Ringkasan Nilai & Identitas -->
+      <section class="result-hero card">
+        <div class="result-identity">
+          <span id="result-status-badge" class="status-badge">SELESAI</span>
+          <h1 class="result-heading">Rekapitulasi Nilai Ujian</h1>
+          <dl class="identity-grid">
+            <div><dt>Nama Peserta</dt><dd id="res-name">-</dd></div>
+            <div><dt>Kelas / Fase</dt><dd id="res-class">-</dd></div>
+            <div><dt>Mata Pelajaran</dt><dd id="res-subject">IPAS Kelas IV</dd></div>
+            <div><dt>Waktu Pengerjaan</dt><dd id="res-duration">-</dd></div>
+          </dl>
+        </div>
+
+        <div class="score-showcase">
+          <span class="score-caption">NILAI AKHIR</span>
+          <div id="final-score-box" class="score-number-wrap">
+            <span id="final-score-value" class="score-number">0</span>
+            <span class="score-max">/ 100</span>
+          </div>
+          <p id="score-encouragement" class="score-msg"></p>
+        </div>
+      </section>
+
+      <!-- Statistik Kartu -->
+      <section class="result-stats-grid" aria-label="Statistik Hasil">
+        <div class="stat-card card stat-green">
+          <strong id="res-correct">0</strong>
+          <span>Jawaban Benar</span>
+        </div>
+        <div class="stat-card card stat-red">
+          <strong id="res-wrong">0</strong>
+          <span>Jawaban Salah</span>
+        </div>
+        <div class="stat-card card stat-gray">
+          <strong id="res-blank">0</strong>
+          <span>Tidak Dijawab</span>
+        </div>
+        <div class="stat-card card stat-blue">
+          <strong id="res-total">20</strong>
+          <span>Jumlah Soal</span>
+        </div>
+      </section>
+
+      <!-- Koreksi & Pembahasan 20 Soal -->
+      <section id="correction-section" class="correction-section">
+        <div class="section-header-row">
+          <h2>Koreksi &amp; Pembahasan Seluruh Soal (1–20)</h2>
+          <div class="filter-pills no-print">
+            <button type="button" class="filter-btn active" data-filter="all">Semua (20)</button>
+            <button type="button" class="filter-btn" data-filter="correct">Benar</button>
+            <button type="button" class="filter-btn" data-filter="wrong">Salah</button>
+            <button type="button" class="filter-btn" data-filter="unanswered">Kosong</button>
+          </div>
+        </div>
+
+        <div id="correction-list" class="correction-list"></div>
+      </section>
+    </main>
+  </section>
+
+  <!-- ================= MODAL KONFIRMASI SELESAI ================= -->
+  <div id="finish-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="finish-modal-title">
+    <div class="modal-card card">
+      <h2 id="finish-modal-title">Konfirmasi Selesai Ujian</h2>
+      <p>Apakah kamu yakin ingin mengakhiri ujian dan melihat hasil nilaimu sekarang?</p>
+      <div class="modal-summary">
+        <div class="summary-item">
+          <span>Sudah Dijawab</span>
+          <strong id="modal-answered-count">0</strong>
+        </div>
+        <div class="summary-item">
+          <span>Belum Dijawab</span>
+          <strong id="modal-unanswered-count">20</strong>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" id="btn-cancel-finish" class="btn btn-secondary">KEMBALI MENGERJAKAN</button>
+        <button type="button" id="btn-confirm-finish" class="btn btn-primary">SELESAI UJIAN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Pemberitahuan Waktu Habis -->
+  <div id="timeout-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="timeout-modal-title">
+    <div class="modal-card card">
+      <h2 id="timeout-modal-title">Waktu Ujian Telah Habis!</h2>
+      <p>Waktu 30 menit telah berakhir. Jawabanmu yang sudah tersimpan akan otomatis dikoreksi.</p>
+      <div class="modal-actions">
+        <button type="button" id="btn-view-timeout-result" class="btn btn-primary btn-block">Lihat Hasil Ujian</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
